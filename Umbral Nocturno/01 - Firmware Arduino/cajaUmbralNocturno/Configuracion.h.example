@@ -1,0 +1,10 @@
+#pragma once
+constexpr char WIFI_NOMBRE[] = "TU_RED_WIFI";
+constexpr char WIFI_CLAVE[] = "TU_CONTRASENA_WIFI";
+constexpr char VISOR_USUARIO[] = "TU_USUARIO";
+constexpr char VISOR_CLAVE[] = "TU_CONTRASENA_VISOR";
+// Copia aquí el nivel que encendía tus tiras en la prueba de luces.
+constexpr int BASE_ENCENDIDA = HIGH;
+constexpr int FLASH_ENCENDIDO = HIGH;
+
+static_assert(sizeof(WIFI_CLAVE) > 1, "Escribe la clave de Lukresia_2.4G en Configuracion.h antes de subir.");

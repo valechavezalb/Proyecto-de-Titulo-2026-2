@@ -1,0 +1,11 @@
+#pragma once
+
+// Datos de TU proyecto. Cambia solamente estas dos cadenas.
+// Usa la Function URL exacta que copiaste de Supabase.
+static const char SYNC_URL[] =
+  "https://TU_PROYECTO.supabase.co/functions/v1/TU_FUNCION";
+
+// La clave DEVICE_UPLOAD_TOKEN que guardaste en Supabase Secrets.
+// No la compartas ni subas este archivo a repositorios públicos.
+static const char SYNC_TOKEN[] =
+  "TU_TOKEN_PRIVADO";
