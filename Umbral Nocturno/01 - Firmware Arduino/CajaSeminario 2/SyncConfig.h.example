@@ -1,0 +1,3 @@
+#pragma once
+static const char SYNC_URL[] = "https://REEMPLAZA_EL_ID.supabase.co/functions/v1/recibir-foto-xiao";
+static const char SYNC_TOKEN[] = "PEGA_AQUI_TOKEN_PRIVADO";
