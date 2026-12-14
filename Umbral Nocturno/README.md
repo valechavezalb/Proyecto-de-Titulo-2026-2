@@ -3,7 +3,7 @@
 ### Sistema físico-digital para la externalización de pendientes antes del descanso.
 
 <p align="center">
-  <img src="./umbral-nocturno.jpg" alt="Prototipo Umbral Nocturno" width="100%">
+  <img src="./umbral-nocturno.png" alt="Prototipo Umbral Nocturno" width="100%">
 </p>
 
 **Proyecto de Título · Diseño Gráfico · 2026**  
